@@ -1,0 +1,142 @@
+body{
+  background-image: url('https://www.chromethemer.com/wallpapers/chromebook-wallpapers/images/960/better-call-saul-chromebook-wallpaper.jpg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.title {
+    color: red;
+    text-align: center;
+}
+
+.gif {
+ 
+    display: block;
+    margin: auto;
+  
+}
+.text {
+    padding: 35px 100px;
+    font-size: larger;
+    font-style: italic;
+    line-height: 24px;
+    border-radius: 16px;
+    animation: aparecer 2s forwards;
+    margin: 35px 35px;
+    color: white;
+    background: linear-gradient(
+        90deg,
+        rgba(255, 0, 0, 0.5),
+        rgba(255, 165, 0, 0.5),
+        rgba(255, 255, 0, 0.5),
+        rgba(0, 128, 0, 0.5),
+        rgba(0, 0, 255, 0.5),
+        rgba(75, 0, 130, 0.5),
+        rgba(238, 130, 238, 0.5)
+      );
+}
+
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+/* Botão */
+.lgbt-btn {
+    padding: 14px 32px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background: #111;
+    border: 4px solid transparent;
+    border-radius: 999px;
+    cursor: pointer;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    transition: 0.2s ease;
+}
+
+/* Borda colorida */
+.lgbt-btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 999px;
+    padding: 4px;
+
+    background: linear-gradient(
+        90deg,
+        rgba(255, 0, 0, 0.5),
+        rgba(255, 165, 0),
+        rgba(255, 255, 0),
+        rgba(0, 128, 0),
+        rgba(0, 0, 255),
+        rgba(75, 0, 130),
+        rgba(238, 130, 238)
+    );
+
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    z-index: -1;
+}
+
+.lgbt-btn:hover {
+    transform: scale(1.05);
+}
+
+/* Overlay fullscreen */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.95);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+/* Imagem fullscreen */
+.overlay img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Botão fechar */
+.fechar {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    color: black;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 1000;
+}
